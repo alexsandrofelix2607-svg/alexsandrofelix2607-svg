@@ -1,6 +1,6 @@
 <div align="center">
 
-# Olá, eu sou Alexsandro Félix 👋
+# Olá, eu sou Alexsandro Felix 👋
 
 **Desenvolvedor Front-end em Natal-RN**
 
