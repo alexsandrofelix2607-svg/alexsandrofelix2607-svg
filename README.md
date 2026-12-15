@@ -40,8 +40,7 @@ Meu objetivo é criar interfaces claras, rápidas e adaptadas para dispositivos 
 | Conversor de Moedas | Conversão de Real para dólar, euro, libra e Bitcoin | HTML, CSS, JavaScript | [Acessar](https://alexsandrofelix2607-svg.github.io/conversor-de-moedas/) · [Código](https://github.com/alexsandrofelix2607-svg/conversor-de-moedas) |
 | DevClub | Recriação de interface com navegação por scroll e tema futurista | HTML, CSS, JavaScript | [Acessar](https://alexsandrofelix2607-svg.github.io/DevClub/) · [Código](https://github.com/alexsandrofelix2607-svg/DevClub) |
 | Drogaria do Futuro | Landing page comercial com WhatsApp, localização e horários | HTML, CSS, JavaScript | [Acessar](https://drogariadofuturo.github.io/Site-drogaria/) · [Código](https://github.com/drogariadofuturo/Site-drogaria) |
-| Nós Nos Importamos | Landing page responsiva para clínica veterinária e pet shop | HTML, CSS | [Código](https://github.com/alexsandrofelix2607-svg/We-Care-About-Your-Pet) |
-| Easy Shopping | Layout de loja criado para prática de responsividade | HTML, CSS | [Código](https://github.com/alexsandrofelix2607-svg/Easy-Shopping-Via-Mobile) |
+| Multi Category Store Landing | Landing page adaptável para cafeteria, mercado, roupas e outros comércios com busca e filtro | HTML, CSS, JavaScript | [Acessar](https://alexsandrofelix2607-svg.github.io/multi-category-store-landing/) · [Código](https://github.com/alexsandrofelix2607-svg/multi-category-store-landing) | 
 
 ## GitHub
 
